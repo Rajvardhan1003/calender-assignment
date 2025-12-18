@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Team Meeting",
+    "date": "2025-12-18",
+    "time": "10:00",
+    "duration": 60
+  },
+  {
+    "id": 2,
+    "title": "Client Call",
+    "date": "2025-12-18",
+    "time": "10:00",
+    "duration": 30
+  },
+  {
+    "id": 3,
+    "title": "Project Review",
+    "date": "2025-12-20",
+    "time": "14:00",
+    "duration": 45
+  }
+]
